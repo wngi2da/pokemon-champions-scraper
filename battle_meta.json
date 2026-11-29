@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-28T09:57:35.537925Z",
+  "updated_at": "2026-11-29T10:00:20.454719Z",
   "season": {
     "id": "regmb-s3",
     "name": "Regulation Set M-B S3",
@@ -22297,7 +22297,7 @@
     {
       "name": "Pikalytics",
       "url": "https://www.pikalytics.com",
-      "scraped_at": "2026-11-28T09:57:34.369337Z"
+      "scraped_at": "2026-11-29T10:00:19.298029Z"
     }
   ]
 }
