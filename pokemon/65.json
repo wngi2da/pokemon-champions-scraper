@@ -3,9 +3,9 @@
   "name": "Alakazam",
   "form": null,
   "competitive": {
-    "usage_rank": 80,
-    "usage_rate": 0.0011286739620047302,
-    "win_rate": 0.5431818181818182,
+    "usage_rank": 77,
+    "usage_rate": 0.0011565481331090944,
+    "win_rate": 0.5305676855895196,
     "moves": [
       {
         "id": 247,

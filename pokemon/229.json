@@ -3,9 +3,9 @@
   "name": "Houndoom",
   "form": null,
   "competitive": {
-    "usage_rank": 106,
-    "usage_rate": 0.0005643369810023651,
-    "win_rate": 0.5,
+    "usage_rank": 133,
+    "usage_rate": 0.00031817699731822246,
+    "win_rate": 0.3968253968253968,
     "moves": [
       {
         "id": 182,

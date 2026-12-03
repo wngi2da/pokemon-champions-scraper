@@ -3,9 +3,9 @@
   "name": "Manectric",
   "form": null,
   "competitive": {
-    "usage_rank": 122,
-    "usage_rate": 0.0004309482400381697,
-    "win_rate": 0.4642857142857143,
+    "usage_rank": 116,
+    "usage_rate": 0.0004444377105397393,
+    "win_rate": 0.5,
     "moves": [
       {
         "id": 521,

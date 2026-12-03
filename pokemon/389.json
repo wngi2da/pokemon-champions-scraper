@@ -3,9 +3,9 @@
   "name": "Torterra",
   "form": null,
   "competitive": {
-    "usage_rank": 169,
-    "usage_rate": 0.00015391008572791776,
-    "win_rate": 0.3333333333333333,
+    "usage_rank": 178,
+    "usage_rate": 0.0001161598561637955,
+    "win_rate": 0.2608695652173913,
     "moves": [
       {
         "id": 838,

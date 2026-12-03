@@ -3,9 +3,9 @@
   "name": "Quaquaval",
   "form": null,
   "competitive": {
-    "usage_rank": 140,
-    "usage_rate": 0.0002924291628830437,
-    "win_rate": 0.43859649122807015,
+    "usage_rank": 144,
+    "usage_rate": 0.00025757185497189434,
+    "win_rate": 0.43137254901960786,
     "moves": [
       {
         "id": 370,

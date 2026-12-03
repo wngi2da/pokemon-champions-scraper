@@ -3,9 +3,9 @@
   "name": "Venusaur",
   "form": null,
   "competitive": {
-    "usage_rank": 23,
-    "usage_rate": 0.014775368229880103,
-    "win_rate": 0.5048611111111111,
+    "usage_rank": 24,
+    "usage_rate": 0.014287662308146846,
+    "win_rate": 0.49982325910215625,
     "moves": [
       {
         "id": 188,

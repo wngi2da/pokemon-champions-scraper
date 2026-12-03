@@ -3,9 +3,9 @@
   "name": "Absol",
   "form": null,
   "competitive": {
-    "usage_rank": 46,
-    "usage_rate": 0.003067941042176494,
-    "win_rate": 0.4698996655518395,
+    "usage_rank": 48,
+    "usage_rate": 0.0029999545461432404,
+    "win_rate": 0.468013468013468,
     "moves": [
       {
         "id": 182,

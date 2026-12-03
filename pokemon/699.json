@@ -3,9 +3,9 @@
   "name": "Aurorus",
   "form": null,
   "competitive": {
-    "usage_rank": 154,
-    "usage_rate": 0.00021034378382815425,
-    "win_rate": 0.5609756097560976,
+    "usage_rank": 146,
+    "usage_rate": 0.000247470997914173,
+    "win_rate": 0.5102040816326531,
     "moves": [
       {
         "id": 59,

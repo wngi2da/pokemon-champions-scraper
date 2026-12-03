@@ -3,9 +3,9 @@
   "name": "Maushold",
   "form": null,
   "competitive": {
-    "usage_rank": 47,
-    "usage_rate": 0.0030063770078853267,
-    "win_rate": 0.44197952218430037,
+    "usage_rank": 50,
+    "usage_rate": 0.0028686434043928627,
+    "win_rate": 0.4375,
     "moves": [
       {
         "id": 266,

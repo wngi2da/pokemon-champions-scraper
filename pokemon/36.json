@@ -3,9 +3,9 @@
   "name": "Clefable",
   "form": null,
   "competitive": {
-    "usage_rank": 59,
-    "usage_rate": 0.001970049097317347,
-    "win_rate": 0.5169270833333334,
+    "usage_rank": 57,
+    "usage_rate": 0.002166633838881229,
+    "win_rate": 0.5,
     "moves": [
       {
         "id": 585,

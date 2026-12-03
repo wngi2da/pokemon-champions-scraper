@@ -3,9 +3,9 @@
   "name": "Malamar",
   "form": null,
   "competitive": {
-    "usage_rank": 111,
-    "usage_rate": 0.0005284246276658509,
-    "win_rate": 0.4174757281553398,
+    "usage_rank": 100,
+    "usage_rate": 0.0006464548516941662,
+    "win_rate": 0.421875,
     "moves": [
       {
         "id": 276,

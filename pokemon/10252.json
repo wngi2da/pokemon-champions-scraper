@@ -3,9 +3,9 @@
   "name": "Tauros-Paldea-Aqua",
   "form": "paldea-aqua",
   "competitive": {
-    "usage_rank": 165,
-    "usage_rate": 0.00016417075810977894,
-    "win_rate": 0.6875,
+    "usage_rank": 176,
+    "usage_rate": 0.0001161598561637955,
+    "win_rate": 0.7391304347826086,
     "moves": [
       {
         "id": 182,

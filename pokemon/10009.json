@@ -3,9 +3,9 @@
   "name": "Rotom-Wash",
   "form": "wash",
   "competitive": {
-    "usage_rank": 67,
-    "usage_rate": 0.001395451443933121,
-    "win_rate": 0.48161764705882354,
+    "usage_rank": 68,
+    "usage_rate": 0.0013888678454366853,
+    "win_rate": 0.49454545454545457,
     "moves": [
       {
         "id": 56,

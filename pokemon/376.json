@@ -3,9 +3,9 @@
   "name": "Metagross",
   "form": null,
   "competitive": {
-    "usage_rank": 40,
-    "usage_rate": 0.00563823947383272,
-    "win_rate": 0.4913557779799818,
+    "usage_rank": 37,
+    "usage_rate": 0.005893850093180406,
+    "win_rate": 0.49700085689802914,
     "moves": [
       {
         "id": 182,

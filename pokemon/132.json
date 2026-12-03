@@ -3,9 +3,9 @@
   "name": "Ditto",
   "form": null,
   "competitive": {
-    "usage_rank": 143,
-    "usage_rate": 0.0002770381543102519,
-    "win_rate": 0.3333333333333333,
+    "usage_rank": 139,
+    "usage_rate": 0.00029292485467391906,
+    "win_rate": 0.39655172413793105,
     "moves": [
       {
         "id": 144,

@@ -3,9 +3,9 @@
   "name": "Espeon",
   "form": null,
   "competitive": {
-    "usage_rank": 181,
-    "usage_rate": 0.00011286739620047301,
-    "win_rate": 0.22727272727272727,
+    "usage_rank": 170,
+    "usage_rate": 0.00014141199880809887,
+    "win_rate": 0.32142857142857145,
     "moves": [
       {
         "id": 408,

@@ -3,9 +3,9 @@
   "name": "Glalie",
   "form": null,
   "competitive": {
-    "usage_rank": 190,
-    "usage_rate": 7.695504286395888e-05,
-    "win_rate": 0.26666666666666666,
+    "usage_rank": 200,
+    "usage_rate": 3.535299970202472e-05,
+    "win_rate": 0.0,
     "moves": [
       {
         "id": 153,

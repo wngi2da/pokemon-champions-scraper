@@ -3,9 +3,9 @@
   "name": "Sceptile",
   "form": null,
   "competitive": {
-    "usage_rank": 69,
-    "usage_rate": 0.0013390177458328845,
-    "win_rate": 0.31992337164750956,
+    "usage_rank": 64,
+    "usage_rate": 0.001656540557466301,
+    "win_rate": 0.3353658536585366,
     "moves": [
       {
         "id": 406,

@@ -3,9 +3,9 @@
   "name": "Gallade",
   "form": null,
   "competitive": {
-    "usage_rank": 72,
-    "usage_rate": 0.0013082357286873009,
-    "win_rate": 0.4411764705882353,
+    "usage_rank": 80,
+    "usage_rate": 0.0011363464189936515,
+    "win_rate": 0.41555555555555557,
     "moves": [
       {
         "id": 533,

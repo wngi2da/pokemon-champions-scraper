@@ -3,9 +3,9 @@
   "name": "Rotom-Frost",
   "form": "frost",
   "competitive": {
-    "usage_rank": 203,
-    "usage_rate": 2.5651680954652958e-05,
-    "win_rate": 0.4,
+    "usage_rank": 196,
+    "usage_rate": 4.545385675974606e-05,
+    "win_rate": 0.2222222222222222,
     "moves": [
       {
         "id": 59,

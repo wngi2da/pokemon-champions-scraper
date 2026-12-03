@@ -3,9 +3,9 @@
   "name": "Ampharos",
   "form": null,
   "competitive": {
-    "usage_rank": 142,
-    "usage_rate": 0.00028216849050118254,
-    "win_rate": 0.34545454545454546,
+    "usage_rank": 132,
+    "usage_rate": 0.0003232274258470831,
+    "win_rate": 0.34375,
     "moves": [
       {
         "id": 406,

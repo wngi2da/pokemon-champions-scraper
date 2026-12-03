@@ -3,9 +3,9 @@
   "name": "Medicham",
   "form": null,
   "competitive": {
-    "usage_rank": 152,
-    "usage_rate": 0.00022060445621001543,
-    "win_rate": 0.32558139534883723,
+    "usage_rank": 159,
+    "usage_rate": 0.00018181542703898425,
+    "win_rate": 0.2222222222222222,
     "moves": [
       {
         "id": 252,

@@ -3,9 +3,9 @@
   "name": "Vaporeon",
   "form": null,
   "competitive": {
-    "usage_rank": 170,
-    "usage_rate": 0.00015391008572791776,
-    "win_rate": 0.23333333333333334,
+    "usage_rank": 165,
+    "usage_rate": 0.0001565632843946809,
+    "win_rate": 0.3225806451612903,
     "moves": [
       {
         "id": 347,

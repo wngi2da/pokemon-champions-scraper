@@ -3,9 +3,9 @@
   "name": "Toxicroak",
   "form": null,
   "competitive": {
-    "usage_rank": 163,
-    "usage_rate": 0.00017443143049164012,
-    "win_rate": 0.5294117647058824,
+    "usage_rank": 177,
+    "usage_rate": 0.0001161598561637955,
+    "win_rate": 0.30434782608695654,
     "moves": [
       {
         "id": 252,

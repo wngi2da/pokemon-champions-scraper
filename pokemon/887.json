@@ -3,9 +3,9 @@
   "name": "Dragapult",
   "form": null,
   "competitive": {
-    "usage_rank": 63,
-    "usage_rate": 0.0016365772449068589,
-    "win_rate": 0.49216300940438873,
+    "usage_rank": 65,
+    "usage_rate": 0.0016161371292354157,
+    "win_rate": 0.475,
     "moves": [
       {
         "id": 182,

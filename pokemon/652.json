@@ -3,9 +3,9 @@
   "name": "Chesnaught",
   "form": null,
   "competitive": {
-    "usage_rank": 83,
-    "usage_rate": 0.0010106762296133265,
-    "win_rate": 0.45685279187817257,
+    "usage_rank": 81,
+    "usage_rate": 0.0010252369913587168,
+    "win_rate": 0.45320197044334976,
     "moves": [
       {
         "id": 596,

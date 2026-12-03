@@ -3,9 +3,9 @@
   "name": "Charizard",
   "form": null,
   "competitive": {
-    "usage_rank": 6,
-    "usage_rate": 0.04337699249431815,
-    "win_rate": 0.5008279124778238,
+    "usage_rank": 7,
+    "usage_rate": 0.042368044928612195,
+    "win_rate": 0.5023840743831207,
     "moves": [
       {
         "id": 182,

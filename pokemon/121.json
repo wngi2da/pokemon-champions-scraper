@@ -3,9 +3,9 @@
   "name": "Starmie",
   "form": null,
   "competitive": {
-    "usage_rank": 92,
-    "usage_rate": 0.0008054627819761029,
-    "win_rate": 0.4394904458598726,
+    "usage_rank": 84,
+    "usage_rate": 0.000959581420483528,
+    "win_rate": 0.4631578947368421,
     "moves": [
       {
         "id": 710,
