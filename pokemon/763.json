@@ -3,9 +3,9 @@
   "name": "Tsareena",
   "form": null,
   "competitive": {
-    "usage_rank": 62,
-    "usage_rate": 0.001717145699812629,
-    "win_rate": 0.4470588235294118,
+    "usage_rank": 64,
+    "usage_rate": 0.001759406250947956,
+    "win_rate": 0.47413793103448276,
     "moves": [
       {
         "id": 813,

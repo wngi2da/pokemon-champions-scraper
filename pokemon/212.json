@@ -3,9 +3,9 @@
   "name": "Scizor",
   "form": null,
   "competitive": {
-    "usage_rank": 86,
-    "usage_rate": 0.000929278849310364,
-    "win_rate": 0.483695652173913,
+    "usage_rank": 89,
+    "usage_rate": 0.0008695915952961162,
+    "win_rate": 0.4883720930232558,
     "moves": [
       {
         "id": 418,

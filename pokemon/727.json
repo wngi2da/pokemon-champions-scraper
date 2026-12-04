@@ -3,9 +3,9 @@
   "name": "Incineroar",
   "form": null,
   "competitive": {
-    "usage_rank": 3,
-    "usage_rate": 0.057882961369272186,
-    "win_rate": 0.48582148154611293,
+    "usage_rank": 2,
+    "usage_rate": 0.0580199601605711,
+    "win_rate": 0.4893691181596375,
     "moves": [
       {
         "id": 252,

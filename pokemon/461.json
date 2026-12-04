@@ -3,9 +3,9 @@
   "name": "Weavile",
   "form": null,
   "competitive": {
-    "usage_rank": 118,
-    "usage_rate": 0.00041918556789543595,
-    "win_rate": 0.5060240963855421,
+    "usage_rank": 117,
+    "usage_rate": 0.0004095169722034035,
+    "win_rate": 0.5185185185185185,
     "moves": [
       {
         "id": 252,

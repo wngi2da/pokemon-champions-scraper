@@ -3,9 +3,9 @@
   "name": "Pidgeot",
   "form": null,
   "competitive": {
-    "usage_rank": 152,
-    "usage_rate": 0.0002121179982121483,
-    "win_rate": 0.3333333333333333,
+    "usage_rank": 148,
+    "usage_rate": 0.00023762095917975268,
+    "win_rate": 0.3404255319148936,
     "moves": [
       {
         "id": 182,

@@ -3,9 +3,9 @@
   "name": "Gyarados",
   "form": null,
   "competitive": {
-    "usage_rank": 74,
-    "usage_rate": 0.0012171532754554225,
-    "win_rate": 0.487551867219917,
+    "usage_rank": 72,
+    "usage_rate": 0.001263941272232727,
+    "win_rate": 0.482,
     "moves": [
       {
         "id": 127,

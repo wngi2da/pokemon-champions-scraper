@@ -3,9 +3,9 @@
   "name": "Aggron",
   "form": null,
   "competitive": {
-    "usage_rank": 99,
-    "usage_rate": 0.0006515052802230269,
-    "win_rate": 0.4418604651162791,
+    "usage_rank": 98,
+    "usage_rate": 0.0006572494615610181,
+    "win_rate": 0.4461538461538462,
     "moves": [
       {
         "id": 776,

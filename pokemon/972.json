@@ -3,9 +3,9 @@
   "name": "Houndstone",
   "form": null,
   "competitive": {
-    "usage_rank": 87,
-    "usage_rate": 0.0009242284207815033,
-    "win_rate": 0.44808743169398907,
+    "usage_rank": 86,
+    "usage_rate": 0.0009302607763632871,
+    "win_rate": 0.44565217391304346,
     "moves": [
       {
         "id": 854,

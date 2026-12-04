@@ -3,9 +3,9 @@
   "name": "Glaceon",
   "form": null,
   "competitive": {
-    "usage_rank": 119,
-    "usage_rate": 0.0004090847108377146,
-    "win_rate": 0.5185185185185185,
+    "usage_rank": 131,
+    "usage_rate": 0.0003336804958694399,
+    "win_rate": 0.5,
     "moves": [
       {
         "id": 573,

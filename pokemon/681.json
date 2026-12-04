@@ -3,9 +3,9 @@
   "name": "Aegislash",
   "form": null,
   "competitive": {
-    "usage_rank": 71,
-    "usage_rate": 0.0013282627030903572,
-    "win_rate": 0.49619771863117873,
+    "usage_rank": 74,
+    "usage_rate": 0.0012133836213434179,
+    "win_rate": 0.48541666666666666,
     "moves": [
       {
         "id": 809,

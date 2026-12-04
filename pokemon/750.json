@@ -3,9 +3,9 @@
   "name": "Mudsdale",
   "form": null,
   "competitive": {
-    "usage_rank": 106,
-    "usage_rate": 0.0005858497093478381,
-    "win_rate": 0.49137931034482757,
+    "usage_rank": 100,
+    "usage_rate": 0.0006269148710274326,
+    "win_rate": 0.5,
     "moves": [
       {
         "id": 182,

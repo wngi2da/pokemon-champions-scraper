@@ -3,9 +3,9 @@
   "name": "Sableye",
   "form": null,
   "competitive": {
-    "usage_rank": 49,
-    "usage_rate": 0.0029191476896814695,
-    "win_rate": 0.43771626297577854,
+    "usage_rank": 50,
+    "usage_rate": 0.0027149458527558974,
+    "win_rate": 0.45251396648044695,
     "moves": [
       {
         "id": 240,

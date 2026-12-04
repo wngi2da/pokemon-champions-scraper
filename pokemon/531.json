@@ -3,9 +3,9 @@
   "name": "Audino",
   "form": null,
   "competitive": {
-    "usage_rank": 140,
-    "usage_rate": 0.00029292485467391906,
-    "win_rate": 0.27586206896551724,
+    "usage_rank": 128,
+    "usage_rate": 0.00035390355622516356,
+    "win_rate": 0.22857142857142856,
     "moves": [
       {
         "id": 791,

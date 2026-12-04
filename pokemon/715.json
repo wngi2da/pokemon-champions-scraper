@@ -3,9 +3,9 @@
   "name": "Noivern",
   "form": null,
   "competitive": {
-    "usage_rank": 142,
-    "usage_rate": 0.0002878744261450584,
-    "win_rate": 0.2982456140350877,
+    "usage_rank": 151,
+    "usage_rate": 0.00022245366391295996,
+    "win_rate": 0.25,
     "moves": [
       {
         "id": 403,

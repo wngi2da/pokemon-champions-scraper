@@ -3,9 +3,9 @@
   "name": "Meowstic",
   "form": null,
   "competitive": {
-    "usage_rank": 91,
-    "usage_rate": 0.0008232198502042898,
-    "win_rate": 0.44171779141104295,
+    "usage_rank": 94,
+    "usage_rate": 0.0007735320586064289,
+    "win_rate": 0.46405228758169936,
     "moves": [
       {
         "id": 252,

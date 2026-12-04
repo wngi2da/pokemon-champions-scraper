@@ -3,9 +3,9 @@
   "name": "Araquanid",
   "form": null,
   "competitive": {
-    "usage_rank": 93,
-    "usage_rate": 0.0007525138508002404,
-    "win_rate": 0.5067114093959731,
+    "usage_rank": 96,
+    "usage_rate": 0.0007280301728060508,
+    "win_rate": 0.5034722222222222,
     "moves": [
       {
         "id": 710,

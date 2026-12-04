@@ -3,9 +3,9 @@
   "name": "Lucario",
   "form": null,
   "competitive": {
-    "usage_rank": 56,
-    "usage_rate": 0.0022979449806316064,
-    "win_rate": 0.43736263736263736,
+    "usage_rank": 53,
+    "usage_rate": 0.002350930766352872,
+    "win_rate": 0.4344086021505376,
     "moves": [
       {
         "id": 370,

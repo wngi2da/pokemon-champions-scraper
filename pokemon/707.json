@@ -3,9 +3,9 @@
   "name": "Klefki",
   "form": null,
   "competitive": {
-    "usage_rank": 134,
-    "usage_rate": 0.0003080761402605011,
-    "win_rate": 0.4262295081967213,
+    "usage_rank": 132,
+    "usage_rate": 0.0003235689656915781,
+    "win_rate": 0.453125,
     "moves": [
       {
         "id": 113,

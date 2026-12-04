@@ -3,9 +3,9 @@
   "name": "Empoleon",
   "form": null,
   "competitive": {
-    "usage_rank": 117,
-    "usage_rate": 0.00042928642495315727,
-    "win_rate": 0.3764705882352941,
+    "usage_rank": 120,
+    "usage_rate": 0.00039940544202554174,
+    "win_rate": 0.379746835443038,
     "moves": [
       {
         "id": 182,
